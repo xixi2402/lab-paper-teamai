@@ -4,13 +4,34 @@
   "workflow": "pre-submit",
   "sourceHash": "6f7ec0181ba232d664a6b66bf3bc863b7073d0e298a44eff44633bc44a2d5f1d",
   "teamRevision": "77f70bbbcb4c2a4851bce574f873b656a7ab5cc2",
-  "phase": "start",
+  "phase": "end",
   "runMode": "attended",
   "origin": {
     "source": "team"
   },
-  "status": "running",
+  "status": "cancelled",
   "startedAt": "2026-12-10T08:47:07.690Z",
   "username": "xixi2402",
-  "publishedAt": "2026-12-10T08:47:07.992Z"
+  "publishedAt": "2026-12-10T08:47:20.379Z",
+  "endedAt": "2026-12-10T08:47:20.372Z",
+  "retainedUntil": "2026-12-24T08:47:20.372Z",
+  "durationMs": 12682,
+  "steps": [
+    {
+      "step": "check",
+      "pass": 1
+    },
+    {
+      "step": "verdict",
+      "pass": 1
+    }
+  ],
+  "stepCounts": {
+    "total": 2,
+    "succeeded": 0,
+    "failed": 0,
+    "skipped": 2,
+    "cancelled": 0
+  },
+  "iterations": 0
 }

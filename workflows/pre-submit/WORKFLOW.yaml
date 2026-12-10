@@ -2,19 +2,15 @@ schemaVersion: v1alpha1
 name: pre-submit
 description: 投稿前门禁：按目标期刊要求检查稿件，输出问题表与是否可投的结论。
 invoke: allow
-inputs: { journal: string, manuscript: string }
-defaults:
-  inputs: { journal: journal-a, manuscript: manuscript/abstract.md }
 steps:
   - id: check
     prompt: |
       你在课题组仓库里做投稿前自检。
 
-      目标期刊：{{ inputs.journal }}
-      期刊要求：docs/{{ inputs.journal }}/author-guidelines.md 与 docs/{{ inputs.journal }}/submission-checklist.md
-      待检稿件：{{ inputs.manuscript }}
+      默认检查：manuscript/abstract.md，投期刊 A（docs/journal-a/）。
+      如果用户在启动这次运行时指定了其他期刊或稿件，以用户指定的为准；期刊名对应 docs/ 下的目录名。
 
-      先读上面两份期刊文档，再读 rules/ 下的 academic-writing、citation-style、figure-style、data-ethics，然后读稿件。
+      先读该期刊的 author-guidelines.md 与 submission-checklist.md，再读 rules/ 下的 academic-writing、citation-style、figure-style、data-ethics，然后读稿件。
       逐项检查：结构、字数、图表、引用、声明、匿名。
       输出一张 Markdown 表：| 项 | 状态 | 位置 | 怎么改 |
       只列「不通过」和「无法确认」的项。每条「怎么改」必须具体到动作，并引用规则或期刊要求。

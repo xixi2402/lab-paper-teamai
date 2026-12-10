@@ -33,14 +33,13 @@ teamai doctor
 `pull` 之后，AI 工具里会多一个 `/workflow-pre-submit`。直接对它说：
 
 ```text
-/workflow-pre-submit 检查 manuscript/abstract.md 投期刊 A
+/workflow-pre-submit
 ```
 
-默认参数是 `journal-a` + `manuscript/abstract.md`，所以直接运行也会跑。
-换期刊或换稿子时传参：
+默认检查 `manuscript/abstract.md` 投期刊 A。要换期刊或稿件，在同一句话里说清楚，例如：
 
 ```text
-/workflow-pre-submit journal=journal-b manuscript=manuscript/main.md
+/workflow-pre-submit 检查 manuscript/main.md 投期刊 B
 ```
 
 工作流会先读对应期刊的 `docs/<期刊>/` 和 `rules/`，再逐项检查，最后给出「可投 / 需修改后投 / 不可投」的结论和阻塞项。

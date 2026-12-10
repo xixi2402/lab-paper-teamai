@@ -1,10 +1,16 @@
-team: my-team
-description: TeamAI shared resources
+team: 课题组论文写作组
+description: 课题组论文规范、投稿自检与审稿回应流程
 repo: https://github.com/xixi2402/lab-paper-teamai
 provider: github
+language: zh
+
 sharing:
   rules:
-    enforced: []
+    enforced: [data-ethics]
+  recall:
+    enabled: true
+  contributeHint:
+    enabled: true
   docs:
     localDir: ./.teamai/docs
   env:

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "v1alpha1",
+  "run": "r5a80257e4836aad6",
+  "workflow": "pre-submit",
+  "sourceHash": "6f7ec0181ba232d664a6b66bf3bc863b7073d0e298a44eff44633bc44a2d5f1d",
+  "teamRevision": "77f70bbbcb4c2a4851bce574f873b656a7ab5cc2",
+  "phase": "start",
+  "runMode": "attended",
+  "origin": {
+    "source": "team"
+  },
+  "status": "running",
+  "startedAt": "2026-12-10T08:47:07.690Z",
+  "username": "xixi2402",
+  "publishedAt": "2026-12-10T08:47:07.992Z"
+}

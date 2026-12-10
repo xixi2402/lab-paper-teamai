@@ -23,9 +23,28 @@ teamai doctor
 | `rules/` | 始终生效的硬约束：写作、引用、图表、数据与诚信 |
 | `skills/` | 按需加载的流程：投稿自检、文献综述、出图、审稿回应 |
 | `agents/` | 模拟审稿人 |
-| `docs/` | 目标期刊的要求与自检清单 |
+| `docs/` | 期刊 A（中文、GB/T 7714）与期刊 B（英文临床、Vancouver）的要求与自检清单 |
+| `workflows/` | 一键投稿门禁 `pre-submit` |
 | `culture.md` | 组内共识 |
 | `learnings/` | 组员沉淀的经验（由 `teamai contribute` 写入） |
+
+## 一键投稿自检
+
+`pull` 之后，AI 工具里会多一个 `/workflow-pre-submit`。直接对它说：
+
+```text
+/workflow-pre-submit 检查 manuscript/abstract.md 投期刊 A
+```
+
+默认参数是 `journal-a` + `manuscript/abstract.md`，所以直接运行也会跑。
+换期刊或换稿子时传参：
+
+```text
+/workflow-pre-submit journal=journal-b manuscript=manuscript/main.md
+```
+
+工作流会先读对应期刊的 `docs/<期刊>/` 和 `rules/`，再逐项检查，最后给出「可投 / 需修改后投 / 不可投」的结论和阻塞项。
+每次运行都有记录，可以在 `teamai workflow` 或 Dashboard 里回看。
 
 ## 怎么改规范
 

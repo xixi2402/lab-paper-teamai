@@ -1,0 +1,9 @@
+language: zh
+
+sharing:
+  recall:
+    enabled: true
+  rules:
+    enforced: [data-ethics]
+  contributeHint:
+    enabled: true

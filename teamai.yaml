@@ -1,9 +1,13 @@
-language: zh
-
+team: my-team
+description: TeamAI shared resources
+repo: https://github.com/xixi2402/lab-paper-teamai
+provider: github
 sharing:
-  recall:
-    enabled: true
   rules:
-    enforced: [data-ethics]
-  contributeHint:
+    enforced: []
+  docs:
+    localDir: ./.teamai/docs
+  env:
+    injectShellProfile: true
+  gitExclude:
     enabled: true
